@@ -1,0 +1,32 @@
+[project]
+name = "deepfinance"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "certifi==2025.4.26",
+    "charset-normalizer==3.4.2",
+    "contourpy==1.3.2",
+    "cycler==0.12.1",
+    "fonttools==4.58.2",
+    "idna==3.10",
+    "kiwisolver==1.4.8",
+    "lxml==5.4.0",
+    "matplotlib==3.10.3",
+    "numpy==2.3.0",
+    "packaging==25.0",
+    "pandas==2.3.0",
+    "pandas-datareader==0.10.0",
+    "patsy==1.0.1",
+    "pillow==11.2.1",
+    "pyparsing==3.2.3",
+    "python-dateutil==2.9.0.post0",
+    "pytz==2025.2",
+    "requests==2.32.3",
+    "scipy==1.15.3",
+    "six==1.17.0",
+    "statsmodels==0.14.4",
+    "tzdata==2025.2",
+    "urllib3==2.4.0",
+]
