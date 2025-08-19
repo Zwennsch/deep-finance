@@ -20,9 +20,10 @@ cpi_us = cpi_us.pct_change(periods = 12, axis = 0) * 100
 cpi_us = cpi_us.dropna()
 cpi_uk = cpi_uk.pct_change(periods = 12, axis = 0) * 100
 cpi_uk = cpi_uk.dropna()
+
+
 # Creating the chart
 fig, ax = plt.subplots()
-
 
 print(len(cpi_us['CPIAUCSL']), len( cpi_uk['GBRCPIALLMINMEI']))
 ax.scatter(cpi_us['CPIAUCSL'], cpi_uk['GBRCPIALLMINMEI'],
