@@ -35,7 +35,9 @@ second_dataframe = pd.DataFrame({'first_column': [7,8,9],
 
 # combine by columns:
 combinded_dataframe = pd.concat([first_dataframe, second_dataframe], axis=1)
+print('combined by columns')
 print(combinded_dataframe)
 # combine by rows:
 combinded_dataframe = pd.concat([first_dataframe, second_dataframe], axis=0)
+print('combined by rows')
 print(combinded_dataframe)
